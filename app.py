@@ -10,8 +10,22 @@ model_cols = joblib.load("model_columns.pkl")
 
 st.set_page_config(page_title="Credit Risk Scoring App")
 
-st.title("📊 FinTech Credit Risk Scoring")
+st.title("FinTech Credit Risk Scoring")
 st.write("Predict probability of loan default using ML model")
+
+# ---------- Sidebar Links ----------
+
+st.sidebar.header("🔗 Connect")
+
+st.sidebar.markdown(
+    """
+**Author:** Panchanand Gupta  
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/thepanchanandgupta)
+- 💻 [GitHub Repo](https://github.com/thepanchanandgupta/Credit-Risk-Scoring-App)
+"""
+)
+
 
 # ---------- Inputs ----------
 
